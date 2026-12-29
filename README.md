@@ -1,6 +1,6 @@
 # INTERmesh
 
-> **Warning: INTERmesh is in active development.** Expect bugs, incomplete features, and breaking changes. Use at your own risk, and back up your device before flashing.
+> **Warning: INTERmesh is in active development.** Expect bugs, incomplete features, and breaking changes.
 
 Metro / Windows Phone style firmware for the **LilyGO T-Deck Plus**.
 
@@ -24,6 +24,13 @@ This is the public build. It contains no personal configuration: **set your own 
 3. On first boot, configure your own Wi-Fi network and credentials.
 4. Enter your own callsign and configure MeshCore LoRa, IRC, APRS-IS, weather, and maps to suit your region and station.
 5. To build from source, extract the source archive and follow the build configuration included in the archive.
+
+## Contributors
+
+- Collin G. — creator, hardware testing, design direction
+- Muse (Meta AI) — co-developer: firmware, UI, Android companion, documentation
+
+INTERmesh is a two-person build — every release is the work of both contributors.
 
 ## Notes
 
